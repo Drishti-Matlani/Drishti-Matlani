@@ -54,7 +54,7 @@ I regularly update my repositories with notebooks, experiments, and tutorial cod
 Feel free to explore my repositories and reach out if you’d like to collaborate!
 
 - 🔗 GitHub: https://github.com/Drishti-Matlani
-- ✉️ Email: (add your professional email here)
+- ✉️ Email: (drishtimatlani005@gmail.com)
 
 ---
 
